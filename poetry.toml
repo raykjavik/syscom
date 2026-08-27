@@ -1,0 +1,45 @@
+[tool.poetry]
+name = "syscom"
+version = "0.0.0"  # DO NOT CHANGE - managed by Git tags and CI
+description = "Syscom testing"
+authors = ["Jakub Bures <buresjak@gmail.com>"]
+
+
+
+
+[tool.poetry.dependencies]
+python = ">=3.11, <3.15"
+numpy ="*"
+scipy = "*"
+plotly = "*"
+ipympl = "*"
+pandas = "2.3.3"
+scikit-learn = "*"
+tqdm = "*"
+matplotlib = "^3.10.8"
+pyqtgraph =">=0.13"
+PyQt6=">=6.6"
+PyOpenGL=">=3.1"
+pyside6= "*"
+
+
+[tool.poetry.group.dev.dependencies]
+ipython = "*"
+nbformat = "*"
+pytest-cov = "*"
+pytest = "*"
+ipykernel = "*"
+folium = "*"
+black = "*"
+paramiko = "*"
+holoviews = "*"
+datashader = "*"
+bokeh = "*"
+jupyter_bokeh = "*"
+panel= "*"
+jupyter = "^1.1.1"
+
+[build-system]
+requires = ["poetry_core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
+
